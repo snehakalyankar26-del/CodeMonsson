@@ -1,0 +1,25 @@
+# Netlify cache and state
+.netlify/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build artifacts
+bin/
+*.class
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
